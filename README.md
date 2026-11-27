@@ -15,10 +15,14 @@ Citation
 ```
 
 ```bibtex
-@article{10.21203/rs.3.rs-8291452/v1,
-  author = {Alam, M. M. and Soares, A. and Rodrigues, J. F. and Spadon, G.},
-  title = {Physics-Informed Vessel Trajectory Prediction via Finite Difference Kinematic Losses},
-  year = {2025},
-  doi = {10.21203/rs.3.rs-8291452/v1}
+@article{alam2026physics,
+  title={Physics-informed vessel trajectory prediction via finite difference kinematic losses},
+  author={Alam, Md Mahbub and Soares, Amilcar and Rodrigues-Jr, Jose F and Spadon, Gabriel},
+  journal={GeoInformatica},
+  volume={30},
+  number={2},
+  pages={36},
+  year={2026},
+  publisher={Springer}
 }
 ```
